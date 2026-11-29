@@ -37,7 +37,7 @@ print the characters and its huffmancode.
 ## Program:
 ```
 # Step 1: Get the input string
-input_string = "huffman coding"  # Example input string
+input_string = "Pavithra K"  # Example input string
 # Step 2: Calculate frequency of each character in the input string
 frequency = {}
 for char in input_string:
@@ -81,7 +81,8 @@ for char, code in huffman_codes.items():
 ```
 ## OUTPUT
 
-<img width="277" height="252" alt="image" src="https://github.com/user-attachments/assets/e5e916a5-8a0b-42c0-9cc3-25eac5e8f414" />
+<img width="274" height="224" alt="image" src="https://github.com/user-attachments/assets/07372b54-d598-430c-aee0-ef39f1e79d31" />
+
 
 ## Result
 
